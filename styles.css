@@ -1,8 +1,20 @@
-/*
+.markdown-preview-view a.tag { unicode-bidi: plaintext; }
+.tag-direction-isolate { unicode-bidi: isolate; }
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
-
-If your plugin does not need CSS, delete this file.
-
-*/
+.tag-direction-isolate, .markdown-preview-view a.tag, .tag-panel-chip { border-radius: 4px; padding: 0 .25em; }
+.tag-panel-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag-panel-chip { height: auto; color: #fff; box-shadow: none; }
+.tag-panel-file { display: block; width: 100%; height: auto; margin: 4px 0; text-align: left; white-space: normal; }
+.tag-chip-0 { background-color: #704938 !important; }
+.tag-chip-1 { background-color: #66552a !important; }
+.tag-chip-2 { background-color: #3c634a !important; }
+.tag-chip-3 { background-color: #3b5c78 !important; }
+.tag-chip-4 { background-color: #67517e !important; }
+.tag-chip-5 { background-color: #7c456d !important; }
+.tag-chip-6 { background-color: #7e4c4c !important; }
+.tag-chip-7 { background-color: #48676a !important; }
+.markdown-preview-view a.tag[class*="tag-chip-"], .tag-direction-isolate .cm-hashtag { color: #fff !important; }
+.markdown-preview-view a.tag .tag-direction-hash { font-size: 0 !important; }
+.tag-direction-hidden-hash { font-size: 0 !important; }
+.tag-direction-isolate { font-size: var(--tag-size); line-height: 1; }
+.tag-direction-isolate .cm-hashtag { padding: 0 !important; border: 0 !important; background: transparent !important; font-size: inherit; line-height: inherit; }
