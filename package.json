@@ -1,6 +1,6 @@
 {
 	"name": "my-tags",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Styles and navigates tags, including in mixed Arabic and English text.",
 	"main": "main.js",
 	"type": "module",

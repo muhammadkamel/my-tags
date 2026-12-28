@@ -1,7 +1,7 @@
 {
 	"id": "my-tags",
 	"name": "My Tags",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"minAppVersion": "1.7.2",
 	"description": "Styles and navigates tags, including in mixed Arabic and English text.",
 	"author": "Muhammad Kamel",
