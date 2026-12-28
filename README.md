@@ -12,7 +12,7 @@ Use the Open note tags command to display the current note's tags and matching n
 
 Run `npm install` and `npm run build` in the project directory. The build produces `main.js`. Test with `manifest.json`, `main.js`, and `styles.css` in a test vault's plugin folder; reload the plugin after changes.
 
-This is an experimental development version, not listed in the community directory. The current manifest ID is a development placeholder and must be changed before submission. Tests are preliminary; see DEVELOPMENT.md for details and limitations.
+This is an experimental development version, not listed in the community directory. Tests are preliminary; see DEVELOPMENT.md for details and limitations.
 
 ## License
 

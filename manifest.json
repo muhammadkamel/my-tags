@@ -1,9 +1,9 @@
 {
-	"id": "obsidian-sample-plugin",
+	"id": "my-tags",
 	"name": "My Tags",
 	"version": "0.1.0",
-	"minAppVersion": "1.0.0",
-	"description": "Isolates tag direction in reading view and Live Preview.",
-	"author": "Local development",
+	"minAppVersion": "1.7.2",
+	"description": "Styles and navigates tags, including in mixed Arabic and English text.",
+	"author": "Muhammad Kamel",
 	"isDesktopOnly": false
 }
